@@ -1,5 +1,6 @@
 {
   "description": "匿名投票与反馈收集小程序",
+  "appid": "wx5cf9e81df48358ee",
   "packOptions": {
     "ignore": [],
     "include": []

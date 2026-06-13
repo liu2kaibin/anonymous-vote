@@ -1,12 +1,12 @@
 {
   "name": "匿名投票反馈",
-  "appid": "",
+  "appid": "wx5cf9e81df48358ee",
   "description": "匿名投票与反馈收集小程序",
   "versionName": "1.0.0",
   "versionCode": "100",
   "transformPx": false,
   "mp-weixin": {
-    "appid": "",
+    "appid": "wx5cf9e81df48358ee",
     "setting": {
       "urlCheck": false,
       "es6": true,
