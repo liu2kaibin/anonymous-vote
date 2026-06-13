@@ -1,0 +1,8 @@
+name = "anonymous-vote-api"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "anonymous-vote-db"
+database_id = ""  # 创建 D1 数据库后填入

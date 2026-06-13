@@ -1,0 +1,25 @@
+{
+  "pages": [
+    { "path": "pages/home/home", "style": { "navigationBarTitleText": "匿名投票" } },
+    { "path": "pages/vote/vote", "style": { "navigationBarTitleText": "投票详情" } },
+    { "path": "pages/feedback/feedback", "style": { "navigationBarTitleText": "提交反馈" } },
+    { "path": "pages/result/result", "style": { "navigationBarTitleText": "结果统计" } },
+    { "path": "pages/admin/admin", "style": { "navigationBarTitleText": "管理后台" } }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "匿名投票",
+    "navigationBarBackgroundColor": "#4A90D9",
+    "backgroundColor": "#F5F5F5"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#4A90D9",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "black",
+    "list": [
+      { "pagePath": "pages/home/home", "text": "活动列表" },
+      { "pagePath": "pages/admin/admin", "text": "管理" }
+    ]
+  }
+}
