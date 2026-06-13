@@ -12,7 +12,7 @@ export default {
   globalData: {
     code: '',
     userInfo: null,
-    baseUrl: ''  // 后端API地址，部署后填入
+    baseUrl: 'https://anonymous-vote-api.liu2kaibin.workers.dev'  // 后端API地址，部署后填入
   }
 }
 </script>

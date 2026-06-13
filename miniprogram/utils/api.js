@@ -1,6 +1,6 @@
 const API = {
   // 基础地址，部署后替换
-  baseUrl: '',
+  baseUrl: 'https://anonymous-vote-api.liu2kaibin.workers.dev',
 
   // 用户相关
   login: '/api/auth/login',

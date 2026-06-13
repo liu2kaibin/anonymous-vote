@@ -5,4 +5,4 @@ compatibility_date = "2024-12-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "anonymous-vote-db"
-database_id = ""  # 创建 D1 数据库后填入
+database_id = "4be5ef6a-a4a0-4aa2-91e3-34048da4c0de"  # 创建 D1 数据库后填入
